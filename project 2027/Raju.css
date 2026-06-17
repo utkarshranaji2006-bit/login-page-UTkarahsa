@@ -1,0 +1,44 @@
+*{
+    text-align:center;
+    color:antiquewhite;
+     background: linear-gradient(to right, #e94322, #e9db1f);
+     padding:20px 10px 10px 20px;
+}
+.one{
+    height:20px;
+    width:25px;
+}
+#one{
+    background-color:whitesmoke;
+    color:blue;
+    font-size:bolder;
+    height:14%;
+}
+#two{
+    background-color:whitesmoke;
+    color:blue;
+    height:15%;
+    width:15%;
+}
+#btn{
+    background-color:rgb(41, 144, 229);
+    color:white;
+    border-radius:25px;
+    height:25%;
+    width:15%;
+    border-color:rgb(15, 185, 204)
+}
+#cont{
+    border-radius:25px;
+    border-color:rgba(17, 205, 225, 0.431);
+    background-color:rgb(204, 15, 15);
+    border:2px solid black;
+}
+#logo{
+    height:45px;
+    width:45px;
+    border-radius:75%;
+}
+.a{
+    border-radius:40%;
+}
